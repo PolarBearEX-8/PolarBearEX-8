@@ -18,7 +18,7 @@ Minecraft plugins · Web projects · Experiments that become repositories
 ### Languages across my repos
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,rust,python,c,ts,js,html,css&theme=dark" alt="Java, Rust, Python, C, TypeScript, JavaScript, HTML and CSS" />
+  <img src="https://skillicons.dev/icons?i=java,rust,python,c&theme=dark" alt="Java, Rust, Python and C" />&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=ts,js,html,css&theme=dark" alt="TypeScript, JavaScript, HTML and CSS" />
 </p>
 
 <div align="center">
